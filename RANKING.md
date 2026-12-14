@@ -2,7 +2,7 @@
 
 <img src="assets/ranking-hero-2026-12-08-dark.png" alt="AI Examination Board. Official All Pakistan AI Talent Ranking: All Pakistan FDE and AI-Native Startup Founders Ranking. Pakistan’s proven AI builders for a global economy. Get deployed as an FDE, launch your AI-native startup, get hired. MCP Apps, Self Improving AI Workers, AI-Native Founders Academy, Universal AI Apps and AI-Native Unicorns, Certification Exams." width="100%">
 
-**Ranking snapshot: December 14, 2026, 5:50 PM (PKT).** Results from **The AI Examination Board**.
+**Ranking snapshot: December 14, 2026, 5:55 PM (PKT).** Results from **The AI Examination Board**.
 
 ## Current Ranking
 
@@ -37,16 +37,12 @@ The AI Examination Board reviewed each submitted fork step by step. The table sh
 | 25 | [Talha Ali](https://github.com/talhaali-dev) | **820** | December 8, 2026 |
 | 25 | [Nimra Naz](https://github.com/nimranaz148) | **820** | December 9, 2026 |
 | 27 | [Quratulain Bilal](https://github.com/Quratulain-bilal) | **800**\* | December 1, 2026 |
-| 28 | [Muhammad Abdullah](https://github.com/abdullahN111) | **700** | December 8, 2026 |
-| 29 | [Syed Muhammad Abdullah Maududi](https://github.com/SaiyedAbdullah-127) | **680** | December 3, 2026 |
-| 30 | [Muhammad Imran](https://github.com/engrimran23) | **670** | December 8, 2026 |
-| 31 | [Ali Imran Malik](https://github.com/am-LLM) | **460** | December 14, 2026 |
 
 \* Quratulain was graded out of 10 (8/10), before the Board moved to grading out of 1000, so her ranking grade is shown as 800.
 
 **Special mention:** **Quratulain Bilal** was the first learner to submit the bootcamp. Read how she did it for $0 of new spending in [The Quratulain Zero-Cost AI Workflow](docs/quratulain-zero-cost-ai-workflow.md).
 
-Congratulations to all thirty-one. Every learner on this list built and deployed real remote MCP servers with sign-in and a multi-tenant database, and most took their work all the way to a capstone. You cannot learn to drive by reading about it, and these learners learned by building.
+Congratulations to all twenty-seven. Every learner on this list built and deployed real remote MCP servers with sign-in and a multi-tenant database, and most took their work all the way to a capstone. You cannot learn to drive by reading about it, and these learners learned by building.
 
 > **Note (December 8, 2026):** an earlier list shared on December 8 did not match the feedback letters and treated missing videos differently for different learners. This ranking corrects both, so several ranks changed.
 
@@ -81,7 +77,7 @@ A single-person AI-native unicorn is an ambitious goal, not a promised outcome o
 ## How the ranking works
 
 - **One rule for everyone.** Two feedback letters did not count project defence and demo videos, while the others did. To compare learners consistently, the current ranking excludes deductions for missing videos for everyone. Defences are still required: a milestone step does not pass without its defence, and The AI Examination Board still expects learners to record them.
-- **Who is listed.** Every learner whose fork has been graded by The AI Examination Board is included, ranked by grade under the current rule.
+- **Who is listed.** Every learner whose fork The AI Examination Board has graded at 720 or more is included, ranked by grade under the current rule. The ranking exists to put proven builders forward, so a grade below 720 stays private between the learner and the Board.
 - **Public evidence, private feedback.** GitHub profiles are public so employers and clients can inspect the work. Detailed feedback and the reasons for individual grades remain private.
 - **A growing ranking.** The current table is a Part I snapshot. Future assessments, certification results and marketplace and founder achievements will extend the ranking once their scoring rules are established.
 
